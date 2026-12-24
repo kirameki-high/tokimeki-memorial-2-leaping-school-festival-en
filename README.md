@@ -62,9 +62,9 @@ The patches go on the original Japanese discs, not on discs that already have an
 
 ## Known limits
 
-- Tested without a window in OpenEmu's PlayStation core with a Japanese BIOS. v0.6.2 was also checked in OpenEmu itself, v0.6.3 was not
-  (title, name entry, saving, loading, disc change), but
-  not on a real PlayStation.
+- Tested without a window in OpenEmu's PlayStation core with a Japanese BIOS. v0.6.2 was also checked in OpenEmu itself
+  (title, name entry, saving, loading, disc change). v0.6.3 has not been, and no version has been tried on a real
+  PlayStation.
 - 10,611 of the 10,619 different story lines have been seen in the running game in English, some of them by a test tool that
   switches on unusual branches. Of the other eight, two are in code the game never runs.
 - All four endings and their credits have run, and full games have been played by the test tool from New Game to the
