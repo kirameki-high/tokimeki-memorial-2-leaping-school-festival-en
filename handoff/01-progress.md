@@ -7,7 +7,8 @@
 - **Newest: `LSF v0.6.2`** (from `LSF script v0.6.2`): fixes listed in `CHANGELOG.md`. `Work/tools/thirdline.py 424` lists third lines the button icon would cover (now none); `Work/menus/tools/credits.sh` redraws the credits. The Japanese movies it reads are in `Work/menus/x/mov/jp`.
 - `../Screenshots v0.6.1`: clean pictures for the release page, not in the repo. `emu/shots.sh OUT N SCENE...` takes more.
 - Patches: `Patches/v0.6.2`, made and proved by `Work/tools/make_patches.sh "LSF v0.6.2" v0.6.2` (disc 1, disc 2, and a small disc 2 with Japanese credits).
-- Second explorer pass finished (51 scenes, no stops, about 97% of lines). Third pass: `emu/explore/todo_late.txt`, seeds 3 and 4, on v0.6.2.
+- Second explorer pass finished (51 scenes, no stops, about 97% of lines). Third pass on v0.6.2 (`emu/explore/todo_late.txt`, seeds 3 and 4) added nothing by itself.
+- **Secret giant-robot ending** (SHM1103, SAK1103, SME1103): the hidden "hesitation" option at a festival-day choice, with two of the story flags 800108a0, 800108a1, 800108a2 set to 1 (SHM1103 checks a1 and a2). `FF=emu/explore/robot.txt ./emu/explore/ex.sh sHm1103 60000 5` forces it. Seen in v0.6.2 in all three routes, no stops: 10,366 of 10,619 lines (98%). What is left (`emu/explore/unseen.txt`) is mostly single lines right after a choice, and the nickname line %e.
 - Still to do: finish testing, second source for Tojo, uncertain staff names in the credits.
 
 - **Repo:** https://github.com/kirameki-high/tokimeki-memorial-2-leaping-school-festival-en (private, made 2026-12-24). This game folder is its working copy, branch `main`. `.gitignore` lets in only named files, so disc data, pictures, dumps and patches stay out. Commit as kirameki-high with the GitHub no-reply address (set in the folder's git config).

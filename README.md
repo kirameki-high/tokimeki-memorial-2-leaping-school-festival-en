@@ -57,7 +57,7 @@ The patches go on the original Japanese discs, not on discs that already have an
 
 - Tested without a window in OpenEmu's PlayStation core with a Japanese BIOS. Not yet played in OpenEmu itself, and
   not on a real PlayStation.
-- About 97% of the 10,619 different story lines have been seen on screen in English, most of them in v0.5.0. The rest have only passed
+- About 98% of the 10,619 different story lines have been seen on screen in English, most of them in v0.5.0. The rest have only passed
   file checks: width, line count, speaker labels and choices.
 - All four endings and their credits have run, and full games have been played by the test tool from New Game to the
   credits. Three of those full games were on v0.5.0 and one on v0.6.1.

@@ -40,6 +40,8 @@
 !/Work/emu/explore/
 /Work/emu/explore/*.txt
 !/Work/emu/explore/todo.txt
+!/Work/emu/explore/todo_late.txt
+!/Work/emu/explore/robot.txt
 
 # Never, wherever they are (the game's own file types, and anything built)
 *.bin
