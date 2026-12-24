@@ -1,0 +1,46 @@
+(Oh? It's Yae-san.
+ What should I do?)
+１"Ask her to walk home with me."
+２"Leave her be."
+２"Leave her be."
+(Oh, well, I'll go home.)
+主人公: Yae-san!
+Kaori: What is it?
+主人公: Want to walk home together?
+Kaori: ...Yeah, okay.
+    Let's go home.
+主人公: Okay, let's go.
+(I have to say something...)
+主人公: By the way, Yae-san,
+    have you decided what you'll do after graduation?
+Kaori: After graduation?
+主人公: Yeah.
+    It might be a little early to ask, though.
+Kaori: ...I haven't thought about it at all.
+主人公: O-oh, of course.
+Kaori: ...
+(Ugh...)
+１"Don't you play volleyball?"
+２"Do you always make dinner yourself?"
+２"Do you always make dinner yourself?"
+Kaori: ...I don't know.
+主人公: You look like you'd be good at volleyball.
+    Didn't you play in junior high or something?
+Kaori: ...I did, but...
+主人公: I knew it.
+    Then why not now?
+Kaori: ...I don't have to tell you.
+    Bye...
+主人公: Oh, Yae-san...
+(I asked too much...)
+Kaori: Yeah, I do...
+主人公: That's amazing.
+Kaori: Not really...
+    When I get home, my mother isn't back yet.
+主人公: I-I see, that must be hard.
+    What kind of job does your mother do,
+    Yae-san?
+Kaori: ...I don't have to tell you.
+    Bye...
+主人公: Oh, Yae-san...
+(I asked too much...)

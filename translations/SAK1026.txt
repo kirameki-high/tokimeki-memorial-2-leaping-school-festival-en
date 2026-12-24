@@ -1,0 +1,266 @@
+(...Ichimonji-san's not coming.
+ Did she go on ahead...?)
+(I'll try the diner.)
+(Huh, it looks like she's not here yet...)
+(I'll try her house...)
+(This is it...
+ Oh...)
+主人公: Ichimonji-san!
+Akane: ...O-oh, it's you.
+    You came looking for me.
+主人公: Yeah.
+Akane: Thank you.
+    ...I'm running a bit late,
+    but I'm going to work now.
+主人公: Okay, I'll help too.
+Akane: ...I'm sorry, every single day.
+    Okay, let's go...
+(What's wrong with Ichimonji-san...?
+ She's not her usual cheerful self...)
+主人公: Hey, Ichimonji-san?
+Akane: Hm? ...What is it?
+主人公: Are you feeling sick or something?
+Akane: Oh, no, it's nothing like that.
+    Don't worry, I'm fine...
+主人公: A-are you sure?
+    That's good, then...
+Akane: .........
+(What on earth is wrong...?)
+Akane: ...Okay, I'll hang out the shop curtain.
+    Thanks for helping again today.
+主人公: ...Right.
+(She's doing her best to smile,
+ but she really is down...)
+(But, well, never mind that for now.
+ I have to work hard and help out at the diner.)
+主人公: Here, Ichimonji-san, I'll put the plates here.
+Akane: ......
+主人公: Ichimonji-san!!
+Akane: Huh?! ...Oh, sorry, sorry.
+    I was just spacing out a bit...
+    Put them over there.
+主人公: O-okay.
+(...Something's definitely wrong with Ichimonji-san.)
+(But anyway, I have to keep at it until closing...)
+主人公: Good work today.
+Akane: ...Oh, yeah, good work.
+    Thanks for today too.
+主人公: ...Hey, Ichimonji-san?
+Akane: Hm?
+    ...What's up?
+(How should I ask her?)
+１"Is something bothering you?"
+２"If I'll do, I'll listen."
+２"If I'll do, I'll listen."
+Akane: ...Bothering me...
+    I guess you could put it that way...
+主人公: What is it?
+Akane: Will you listen?
+主人公: Yeah, of course.
+Akane: ...Well, you did hear what I was
+    talking about with Uncle Kazumi yesterday.
+    I guess I should tell you.
+主人公: Yeah... If you don't mind...
+Akane: Okay, then listen.
+Akane: You'll listen?
+主人公: Yeah. I don't know what happened,
+    but when things are hard,
+    it helps to tell somebody.
+Akane: ...Yeah.
+    Maybe you're right.
+主人公: So go on, okay?
+Akane: Okay, thank you.
+    But since we're going to talk...
+主人公: ???
+Akane: Could we go somewhere else?
+(...Huh? This is...)
+Akane: The starry sky from up here's the best, right?
+主人公: R-right...
+(It really is a beautiful night sky...
+ I've never been here at night before.)
+Akane: Ah, a shooting star!!
+Akane: .........
+(She's making a wish...
+ Ichimonji-san's surprisingly girlish...)
+(But it's rude to say "surprisingly."
+ She's homey, and cute,
+ and very girly. But...)
+(But why don't I usually get that feeling?
+ Is it because she has it so hard?
+ ...Is that what she wants to talk about?)
+Akane: I used to come here a lot with my dad...
+主人公: Your dad?
+    ...Hey, Ichimonji-san, your dad's...
+Akane: Yeah, that's what I'll tell you about.
+主人公: Okay.
+Akane: It'll take a while. Is that all right?
+主人公: Yeah, I don't mind.
+Akane: ...The truth is, my parents are missing.
+    Did you know?
+主人公: N-no, this is the first I've heard of it.
+Akane: I thought so.
+    They didn't skip town to run from debts or anything.
+    It's more like, um...
+主人公: ???
+Akane: ...They're off on a training journey.
+主人公: T-training?!
+Akane: ...Yeah.
+    My dad's a martial artist.
+主人公: A m-martial artist...
+Akane: He's really strong, my dad.
+    He was always challenging other dojos
+    and other schools, but he's never lost once...
+Akane: And he says he's beaten
+    a lion and a gorilla too...
+主人公: H-he's that amazing...?
+Akane: Yep, that's right.
+    ...Oh, but, sorry.
+    Even Dad says he's lost just twice...
+主人公: Huh, even your dad?
+    ...It's a big world.
+Akane: That's not it.
+    One of them's from this town.
+主人公: Huh?!
+    Th-there's someone that strong in this town?!
+Akane: Yep.
+    And it's somebody you know well.
+    ...You met him yesterday, didn't you?
+主人公: Huh, yesterday?
+    ...D-don't tell me it's...
+Akane: That's right, it's Uncle Kazumi.
+主人公: Whaaat?!
+(Hmm, I knew he was no ordinary man, but still...)
+(So that means lion /
+ gorilla < Ichimonji's
+ dad < Bakuretsuzan?!)
+Akane: So Dad looked up to him as his master,
+    and Uncle Kazumi's been visiting us since I was little.
+    That's why I know him so well.
+主人公: I see, so that's how it is...
+Akane: And there's another
+    reason he's his "master."
+主人公: Huh, what do you mean?
+Akane: Dad's a Hibikino graduate too.
+主人公: Oh, is that right...?
+    So the principal was his teacher.
+Akane: Yep. Mom was there too,
+    two years below Dad.
+    And so was my big brother...
+主人公: Wow, the whole family went there...
+Akane: Yep, that's right, that's right.
+    ...Oh, sorry, I got off track.
+主人公: Oh, that's fine... So?
+Akane: How far did I get?
+主人公: Umm... Your dad went off to train...
+Akane: Oh, yeah, that, that.
+    ...So, he's been away for years,
+    and Mom's with him.
+主人公: I-I see...
+    And you haven't heard from them?
+Akane: No... Nothing at all,
+    except for the letter they
+    left behind when they went...
+主人公: I see...
+    So, what did the letter say?
+Akane: Well, that he won't come back
+    until he's mastered the way, and...
+主人公: Yeah, and?
+Akane: That I should live on together with my brother,
+    and that this is my training...
+主人公: Th-that's training?
+Akane: ...Yeah.
+    What do you think?
+(Th-this is all so sudden...
+ How should I answer?)
+１"What selfish parents!!"
+２"There must be some deep meaning in it."
+２"There must be some deep meaning in it."
+Akane: ...Right, anyone would think that.
+主人公: I mean, because of that, you're always
+    busy working. You're the real victim here!!
+Akane: The victim, huh...? I sure thought so too, at first.
+主人公: Huh? You mean you don't think so now?
+Akane: Yeah.
+    Lately, I've finally started to think Dad was right.
+主人公: Really?
+    Even though you're going through all this?
+Akane: Yeah, I mean, there's always someone
+    better off and someone worse off, right?
+    I'm lucky just to be healthy and get by every day.
+主人公: Ichimonji-san...
+    ...You're amazing.
+Akane: Oh, it's nothing like that.
+    ...And I still get down all the time,
+    you know... But...
+主人公: ...But?
+Akane: ...Lately, I can bounce right back.
+    Why do you think that is?
+主人公: Huh?
+    Even if you ask me why, I wouldn't know...
+Akane: ...I see. Right...
+    You wouldn't know...
+主人公: Tell me.
+Akane: Nooope.
+    It's a secret!
+主人公: Don't be so mean.
+Akane: Hahaha...
+    But I wonder if I'll be able to tell you someday...
+主人公: Huh?
+Akane: It's nothing, it's nothing.
+主人公: .......
+(What was she about to say...?)
+Akane: Yeah, that's what I've decided to think too.
+    I wasn't abandoned.
+    I'm sure there's some deep meaning in it.
+主人公: Yeah, I'm sure there is.
+Akane: Thank you.
+    You're really kind.
+主人公: No, I'm not...
+Akane: ...Even now, I feel like Dad's
+    watching over me from somewhere...
+主人公: I see...
+主人公: I don't know what to say...
+Akane: I guess not...
+主人公: ...
+Akane: Oh...
+    You don't have to be sorry.
+    It's not your problem, after all...
+(Ugh, this is kind of awkward...)
+Akane: And today, actually... Uncle Kazumi said
+    he saw someone who looked like Dad...
+主人公: Huh, today?
+Akane: Yeah.
+    By the school gate, this morning...
+    So I just couldn't sit still...
+主人公: I see, of course you couldn't.
+    ...So, did you find him?
+Akane: No...
+    ...He was nowhere to be found.
+主人公: I see, that's too bad...
+Akane: Yeah, but it's okay.
+    I believe we'll all live together again someday.
+    And besides...
+主人公: Besides?
+Akane: When that day comes, I'll be the daughter of
+    the greatest fighter in the world! How cool is that?!
+主人公: Yeah, it sure is...
+Akane: ...Thank you.
+主人公: Huh, for what?
+Akane: For listening to me.
+    ...I feel better now.
+主人公: Oh, I'm glad, then.
+Akane: All riiight, I'm going to do my best
+    again tomorrow!! ...Wait, ahh, oh nooo!!
+主人公: Wh-what's wrong?
+Akane: It's already this late!!
+    My brother's waiting at home for his dinner today!!
+    ...Sorry, I'll leave you here!!
+主人公: Oh, okay.
+Akane: Okay, bye-byeee!!
+(She's gone...)
+(So now she has to go and feed her brother...
+ Ichimonji-san has it tough.)
+(...Hm, wait a minute. Her brother.
+ What on earth does her brother do?)
+(...Well, I'm sure she'll tell me someday.
+ Someday...)

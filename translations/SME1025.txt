@@ -1,0 +1,255 @@
+(The festival's almost here...
+ Everyone's so lively...)
+(Now, what should I do...?)
+(I'm not in a club or anything...)
+???: %e.
+主人公: Hm?
+    Oh, Ijuin-san!!
+Mei: It takes nerve not
+    to notice when Mei calls you.
+主人公: Huh? Oh, sorry.
+    I was just thinking about something...
+Mei: Thinking?
+    About what did you waste your thoughts?
+主人公: Well, about what to do today.
+Mei: Then there is no need to think.
+    You shall help Mei.
+主人公: Help you with the Computer Club?
+Mei: But of course.
+    Now, what shall you do?
+(What should I do...?)
+１"Sure, okay."
+２"I've got something to do today."
+２"I've got something to do today."
+Mei: ...
+主人公: S-sorry...
+主人公: Oh...
+(Ahh, she's gone...
+ ...What should I do now?)
+１"I'll look in on the Tea Ceremony Club."
+２"I'll look in on the Drama Club."
+２"I'll look in on the Drama Club."
+(That's right, Hikari asked me to help
+ with the festival preparations...)
+(Minazuki-san must be waiting too...
+ I have to get to the Tea Ceremony Club.)
+(That's right, Minazuki-san asked me
+ to help with the festival preparations...)
+(Hikari's helping too...
+ Okay, off to the Tea Ceremony Club.)
+(The Tea Ceremony Club...
+ Hikari and Minazuki-san must be working hard...)
+(...But I might only get in the way if I go...
+ I'll just go home after all...)
+(Right, I couldn't help out yesterday...
+ Let's go and see.)
+(Right, I couldn't help out yesterday...
+ Let's go and see.)
+(The Drama Club...
+ Shirayuki-san and Kotobuki-san must be working hard...)
+(...But I might only get in the way if I go...
+ I'll just go home after all...)
+Mei: Indeed, that is the right answer.
+    Then let us go.
+Mei: Still, how should Mei put it...?
+主人公: Huh, put what?
+Mei: A school festival is not such a bad thing.
+主人公: It really feels like a festival.
+Mei: Indeed. Somehow, the mood is enjoyable.
+主人公: Yeah, it is...
+Mei: That is enough idle talk.
+    Now, let us work hard to finish the master.
+主人公: What should I do?
+Mei: There is a mountain of odd jobs waiting for you.
+    First of all...
+(Sigh... This is hard work...
+ It's a brainy club, but I only get the manual labor...)
+Mei: That shall be all for today.
+Mei: You there, what do you intend to do now?
+１"I shall do as Mei-sama commands."
+２"I'm tired, so I'll go home."
+２"I'm tired, so I'll go home."
+Mei: Indeed... You there seem to be
+    learning the ways of the world at last.
+    Then you shall come to the mansion.
+主人公: To the mansion...
+Mei: Indeed. Do you have some complaint?
+主人公: N-no.
+Mei: Then let us go.
+Mei: I see. It cannot be helped.
+    You have done well.
+主人公: Yeah. Well, bye...
+(Now, time to go home...)
+Mei: Then Mei shall go and change.
+    Go on ahead to the game room.
+主人公: Oh, okay...
+(...Still, this really is a huge mansion...)
+???: Who are you?
+主人公: Oh, um, I'm...
+???: A suspicious fellow...
+    Sotoi, an intruder!!
+    To arms, to arms!!
+主人公: Oh, no,
+    I'm not anyone suspicious!!
+???: Then who are you?
+    What business could someone as plainly
+    lowborn as you have in this mansion?
+主人公: Huh? Well...
+１"I'm a friend of Mei-san's."
+２"I'm only here because Mei called me!"
+３"And who are you, asking that?"
+３"And who are you, asking that?"
+主人公: Come to think of it, why am I here?
+???: Intruder, intruder!!
+    To arms, to arms!!
+主人公: W-whoa!!
+    W-wait a minute!!
+主人公: W-wait a second...
+    I'm only here because Mei-san invited me...
+???: ...Hmm.
+(...What is it? Why the hard stare?)
+???: Mei did?
+主人公: Yes, that's right...
+???: ...Hmm.
+(...What is it? Why the hard stare?)
+???: "Mei," you say?
+主人公: Y-yeah, that's right.
+???: To call a member of the Ijuin family by name alone!
+    I cannot let that pass!!
+主人公: Huh? W-well...
+???: Just who are you?
+    How did you get into this mansion?
+主人公: How?
+    In the car, with Mei and Mihara-san...
+???: ...In the car?
+    Why would a commoner like
+    you be in an Ijuin family car?!
+主人公: B-because I'm a friend of Mei-san's...
+???: A friend?
+主人公: Well, I say friend, but strictly speaking...
+???: Oh? So you mean to say it is good
+    manners to give my own name first.
+主人公: N-no, I wouldn't go that far...
+???: However, I am not on equal terms
+    with the likes of you. Who on earth are you?
+主人公: W-well, I'm Mei-san's friend,
+    or, how do I put it, um...
+???: Mei's?
+主人公: Yes, sort of.
+    And so today...
+???: Mihara. Mihara, are you there?
+Sakunoshin: Yes, how may I be of service?
+???: This person claims to be a friend of Mei's.
+    Is that true?
+Sakunoshin: Yes, Rei-sama.
+    This is a student one year
+    above Mei-sama at her school.
+(...Rei-sama?
+ Then could this be...?)
+???: One year above?
+    Then he is in the same grade as me.
+    Ah, and this is a regular Hibikino uniform...
+Sakunoshin: Yes, Rei-sama.
+???: I see...
+    Mihara, you may go.
+Sakunoshin: Please excuse me.
+???: Hmm, I see. That was rude of me.
+    I shall apologize, for form's sake.
+(I've never heard an apology like that...)
+???: My name is Rei Ijuin.
+    I am Mei's older brother.
+(Oh, I thought so.)
+Rei: ...And what is your name?
+主人公: Oh, I'm 主人公.
+Rei: ...So that is you?
+    ...I must say, Mei has curious taste...
+主人公: Huh, what was that?
+Rei: Oh, pardon me. I was talking to myself.
+主人公: Right...
+Rei: ...By the way, where is Mei?
+主人公: She's changing. She told me to wait here...
+Rei: I see, she is not here. That is convenient.
+    Let me give you one warning.
+主人公: Yes, what is it?
+Rei: If you make Mei cry, I will not forgive you.
+    Do that, and the whole might of the Ijuin
+    family will be used to annihilate you.
+主人公: Oh, y-yes, sir...
+(The people in this family might really do it...)
+Mei: Hey! You there!
+Mei: ...By the way, you there.
+主人公: Wh-what?
+Mei: Mei thought she heard Brother's voice just now...
+主人公: Oh, I just met him, right here.
+Mei: I-is that true?
+主人公: Yeah.
+    What about it...?
+Mei: You there, you were not rude to him, were you?
+主人公: N-no, I don't think so...
+Mei: What sort of feeble answer is that?
+    ...Well, very well.
+    But Mei wanted to see him too...
+主人公: Huh, was your brother away somewhere?
+Mei: No!!
+    Brother is a busy person.
+    Mei hardly ever gets to see him.
+主人公: I-is that so?
+Mei: In time he shall inherit the entire Ijuin family.
+    For that, he has been busy studying
+    how to rule since he was very small.
+主人公: That sounds tough.
+Mei: Indeed... You two are not just chalk and cheese.
+    You are as different as Jupiter and a gumdrop!!
+主人公: ...What does that mean?
+Mei: That it is silly even to compare you!!
+主人公: ...I see.
+    But you get to see him at meals and so on, right?
+Mei: At dinner, Mei cannot talk to him very freely...
+主人公: Huh, at a family meal?
+    It's pretty lively at my house...
+Mei: ...Do not lump us in with commoners.
+主人公: Oh, sorry.
+Mei: It is all right.
+    ...Oh, we have wasted time.
+    In any case, let us go.
+主人公: Okay.
+Mei: Now, today Mei shall beat
+    the mountain monkey's record.
+主人公: Yeah, let's do our best.
+Mei: Phew...
+    That was close... ...Still,
+    this game is quite worth the effort to master.
+主人公: Yeah, it is...
+    By the way...
+Mei: Hm? What is it?
+主人公: When you're playing games,
+    you look so serious, or really full of life, Ijuin-san.
+Mei: Y-you there, were you watching Mei's face?
+主人公: Yeah, I was.
+Mei: ...Stop that. It is embarrassing.
+主人公: Come to think of it...
+Mei: What is the matter?
+主人公: ...Homura looked like that at the arcade.
+Mei: Y-you there, would you liken Mei to that monkey?
+主人公: No, it's not that... ...I just wondered if
+    everyone who's good at games looks like that.
+Mei: Even so, it is unpleasant.
+    Mei is a proper human being.
+    And one of the noble sort.
+主人公: ...Noble, huh?
+    Hey, I've been wanting to ask you this for a while.
+    Why do you hate Homura so much?
+Mei: ...It is not that Mei hates her.
+主人公: What do you mean?
+Mei: Mei feels that to accept her
+    existence would be to deny Mei's own.
+主人公: ???
+Mei: Oh, forgive Mei. That was too great
+    a strain on your smooth little brain.
+    ...It is nothing. Forget it.
+主人公: Even if you tell me to forget it...
+Mei: ...Mei is tired now.
+    You may hurry along home.
+主人公: Okay.
+    Well, goodbye.
+Mei: Indeed... Farewell.

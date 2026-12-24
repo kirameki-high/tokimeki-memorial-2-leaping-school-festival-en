@@ -1,0 +1,51 @@
+# 01 Progress (23 Dec 2026)
+
+## State
+- Originals: `Japanese/LSF Disc 1.bin`, `LSF Disc 2.bin` (read-only, MD5s match README).
+- **Script: all 13,812 rows have an English draft** (`translations/*.txt`, one file per overlay). `checktr.py` finds no problems and every overlay fits.
+- Builds in `Work/`: `LSF original` (unpatched), `LSF test1` (one line), `LSF test2` (font, opening scene), `LSF test3` (whole script draft), **`LSF test4`** (test3 plus menus, name entry, save messages, diner game, pictures and English ending credits; made by `Work/menus/tools/build_menus.py`, see `Work/menus/NOTES.md`). **`LSF test5`** = test4 plus Mei's poster in English (E_ST099.TML and its album copies L_/S_ST099.BMP, made by `menus/tools/poster.py`; seen running in the festival scene). Builds now use semantic versions (Craig, 2026-12-24): test5 = 0.5.0, **`LSF v0.6.1`** (2026-12-24, newest; v0.6.0 without Homura's armband) = new script build `LSF script v0.6.0` plus menus, English signs and logo; see `CHANGELOG.md` and `translations/VERSION`.
+- Patches: `Patches/v0.6.1`, made and proved by `Work/tools/make_patches.sh "LSF v0.6.1" v0.6.1` (disc 1, disc 2, and a small disc 2 with Japanese credits).
+- Still to do: finish testing, second source for Tojo, uncertain staff names in the credits.
+
+## Testing
+- **Seen running in LSF test4:** title menu, name entry ("Tanaka Kenji"), name in story text, options, save, overwrite, load from a fresh boot, extras, free talk list, disc message and swap, diner game, all four endings with their credits and back to the title.
+- **Seen running in LSF test3:** 7,400 of 10,619 different lines; 9 of 17 full playthroughs reached the credits.
+- **Only file checks so far:** the other lines, %e, card error messages, some diner replies, OpenEmu.
+- **Running / to resume:** `Work/emu/explore/pool.sh 60000 1 2` tries every choice with random story flags in the scenes of `emu/explore/todo.txt` (results `Work/shown4/ex`, finished scenes in `done.1`, just start it again to resume). Full games: `B="LSF test4/LSF test4.m3u" ST=t4jump IDLE=16000 EV=40 D=shown4/fullN ./emu/jump.sh 250000 N sStart`. Homura's late scenes: `shown4/hm`.
+- Count what has been seen: `emu/explore/count.sh` (gathers all logs, prints lines seen per scene). The route number at 800110b4 (1, 2 or 3) opens most hidden branches: with it, SMY1024 went from 14% to 99%.
+- States for test4: `emu/states/t4title`, `t4jump` (name typed, Disc 1), `t4end` (name typed, Disc 2 in the drive, use with `emu/d2/d2.m3u`). Remake them after changing MAIN.EXE.
+- States for v0.6.0: `t6title`, `t6jump` (Disc 1), `t6end` (Disc 2, use with `emu/d26/d2.m3u`). `emu/tour.sh OUT N SCENE...` jumps to scenes and takes a picture every 4 presses, to look at art.
+- A scene opened by jumping has no route set, so afterwards the same morning repeats. That is not a game bug.
+
+## Commands (from Work/)
+- `tools/checktr.py` checks every `translations/*.txt`; `tools/rebuild.sh "BUILD NAME"` checks, builds from fresh copies, verifies the originals.
+- `tools/dr.py -p NAME...` prints the Japanese of a scene, one speech per line, with English already used elsewhere. `tools/dr.py -w NAME...` turns `draft/NAME` (row number, then English) into `translations/NAME.txt`: labels, brackets and line breaks are added, and lines that are too long are refused. **Edit `draft/NAME`, not the translations file,** except SSTART, SHM1023, SAK1023 and the short S1xxxM/N files, which are edited directly.
+- `tools/fix.py` changes single lines: `== NAME`, then `row new English`, on standard input.
+- `emu/pool.sh FRAMES SEED JOBS` plays every scene in `emu/scenes.txt`; text and pictures go to `shown3/play`. `emu/jump.sh FRAMES SEED SCENE` plays one. Both start from `emu/states/t3jump` (name entry, before the first scene loads); that state holds the test3 program, so remake it after changing MAIN.EXE.
+- `tools/tm.py DIR NAME` / `tools/tm.py -w DIR NAME` reuse lines already translated; `tools/review.py` writes `translations/review.html`.
+- `emu/run.sh "GAME.m3u" ...` as in DSV's emu README. `emu/states/ok2` is a state at the last name screen of LSF test2 (old program inside: remake after changing MAIN.EXE).
+- Title to first scene: `run=2700 tap=start:6:200 tap=start:6:400 tap=start:6:300 tap=circle:6:300 tap=circle:6:300 mash=circle:8:6:40 tap=triangle:6:120 mash=circle:8:6:40 tap=triangle:6:120 tap=circle:6:300`.
+- `tools/bootexe.py COPY PROGRAM.EXE` starts a minigame directly on a scratch copy.
+
+## Addresses found (besides README)
+| Address | What |
+|---|---|
+| 8002dffc | wait for a button at the end of a page (a1 = source file name) |
+| 800302b0 | show the menu (calls 8002fbcc) |
+| 8002d8a0, 8002db7c, 8002daf8 | one letter, one cell to VRAM, clear box: left untouched |
+| 80055210-80055e27 | unused code, now holds the proportional renderer and font (2,591 of 3,096 bytes) |
+| gp = 80071f10 | text buffer 80075148; choice count 80071f8e; choices 80073d20, 258 bytes each |
+| 800110a2, 800110aa | player's surname and given name, 8 bytes each |
+| 8007236c | "sStart", the first scene's name. Overwriting it during name entry jumps to any scene (works) |
+
+## Test notes, evening of 2026-12-23
+- Full games from New Game to the credits and back to the title: `shown4/full31`, `full32`, `full33`, no stops.
+- Jumping straight to a November 1 scene makes November 2 repeat for ever. That is the jump, not the game: S1102M picks the scene from marks at 800101cb (Homura), 80010199 (Akane) and 800102f7 (Mei). Set one to 1 with `hex=`. The untouched Japanese scenes do the same.
+- Garbage in a log during the diner is the logger: HAIZEN.EXE loads over MAIN.EXE.
+- `emu/explore/reach.py` splits unseen lines into reachable and dead code: only 2 are dead. `emu/explore/pool.sh 60000 1 2` works through `todo.txt` and can be restarted.
+- `tools/make_patches.sh "LSF test5" VERSION` tried once: disc 1 0.8 MB, disc 2 93 MB, small disc 2 (Japanese credits) 0.8 MB; each rebuilds its disc exactly. No release patches made yet.
+- Homura's November 2, the change to Disc 2, November 3 and the credits run in LSF test5 (`Work/shown4/hm2/late2`). It ended on Hikari's normal ending, because a jump skips the earlier days that earn Homura's. Homura's own ending was seen separately by jumping to it.
+- States `emu/states/t5jump` and `t5title` come from test5's own boot (`emu/newname.py` makes them). `t4jump` holds a program from before the disc message fix, so it still shows "Insert DISC 2    In"; the message is clean in test5.
+- **Hidden option:** in 14 scenes (17 menus) a flag at 8007226a is set just before the menu. Moving the cursor 5 or more times without choosing ends the menu and gives choice result 100 (800110b4), which leads to its own lines. No extra on-screen text.
+- Minigames all start through 80033224. Results: 8001000a (God Riller), 80010016 (diner), 1 or 2.
+- First explorer pass (seed 1, `shown4/ex`): 9,892 of 10,619 lines seen. Second pass (seed 2, `shown4/ex2`): the explorer now uses the hidden option, steps past minigames with each result, and tries flags it used to skip. Restart with `emu/explore/pool.sh 60000 2 3`. `emu/psx_v1*` is the older driver.

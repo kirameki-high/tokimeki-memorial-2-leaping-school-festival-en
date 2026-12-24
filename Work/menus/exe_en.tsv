@@ -1,0 +1,138 @@
+# address	mode	English	(mode: n = narrow font, f = wide letters, one per 16 px cell; p = must stay in its own slot; m = map label, padded so its box fits)
+80028a74	f	   Volume 
+80028a8c	f	   On/Off 
+80028aa4	m	Karaoke
+80028ab8	m	Shopping District
+80028ac8	m	Burger Shop
+80028adc	m	Hibikino High
+80028aec	m	Central Park
+80028af8	m	Diner
+80028b04	m	Flea Market
+80028b10	m	Station Square
+80028b20	m	Riverside Park
+80028b4c	fp	　Ｉｎｓｅｒｔ　ＤＩＳＣ　２　　
+80028b70	fp	　　Ｎｏｔ　ＤＩＳＣ　２　　　
+80028b90	fp	　Ｉｎｓｅｒｔ　ＤＩＳＣ　１　　
+80028bb4	fp	　　Ｎｏｔ　ＤＩＳＣ　１　　　
+80028be0	f	Junichiro
+80028bec	f	Kasumi
+80028bf8	f	Mei
+80028c04	f	Kaedeko
+80028c10	f	Kaori
+80028c1c	f	Miho
+80028c28	f	Homura
+80028c34	f	Akane
+80028c40	f	Kotoko
+80028c4c	f	Hikari
+80028c64	n	%d/%d/1999 (%s)
+80028df8	n	Note: you are controlling Kotobuki-san.
+80028e24	n	Note: you are controlling Shirayuki-san.
+80028f4c	n	１　Godriller
+80028f60	n	２　Serving Game   
+80028f78	n	３　Menko Game     
+80028f8c	n	４　Free Talk
+80028fa0	n	５　Album Mode     
+80028fb4	n	６　Back
+80028fc0	n	１　Akane
+80028fd4	n	２　Hikari
+80028fe8	n	３　Homura
+80028ffc	n	４　Junichiro
+80029010	n	５　Kaedeko
+80029024	n	６　Kotoko
+80029038	n	７　Kaori
+8002904c	n	８　Kasumi
+80029060	n	９　Mei
+80029074	n	Ａ　Miho/Maho
+8002908c	n	Ｂ　Maeka
+800290a0	n	Ｃ　Miyuki
+800290b0	n	Ｄ　Takumi
+800290c0	n	Ｅ　Back
+800292e4	n	　　Effects
+80029304	n	　　Voice
+80029324	n	　　Music
+80029344	n	６　Vibration:  [ON]  /  OFF
+80029368	n	６　Vibration:   ON   /  [OFF]
+800293a0	n	４　Load Game
+800293b4	n	５　Load EVS
+800293c8	n	７　Exit
+800293d8	n	１　"I've come this far, I'll save."
+800293fc	n	２　"Nay! A real man keeps no records!"
+8002942c	n	？　Cancel
+8002943c	n	１　Memory card slot 1
+8002945c	n	２　Memory card slot 2
+8002947c	n	３　Cancel
+80029490	n	１　Format it
+800294a8	n	２　Cancel
+800294bc	n	１　Overwrite
+800294d0	n	１　Update the system file
+800294f4	n	２　Continue, don't update
+80029514	n	　Save canceled.
+80029538	n	　Not keeping any records? You do like to live wild.
+80029570	n	　Please choose a memory card slot.
+8002959c	n	　No memory card found.
+800295c4	n	　This memory card is not formatted.
+800295f0	n	　Format complete.
+8002960c	n	　Format failed.
+80029630	n	　Load failed.
+8002964c	n	　Not enough free blocks.
+80029670	n	　Save failed.
+8002968c	n	　Save complete.
+800296a8	n	　No EVS data was found.
+800296d4	n	　Load complete.
+800296f0	n	　Memory card slot 1
+80029710	n	　System data autoloaded.
+80029738	n	　System file updated.
+80029760	n	　There is no data.
+8002977c	n	　There is no system file.
+800297a0	n	　Load stopped.
+800297bc	n	　This old-version data cannot be used.
+800297e8	n	　This data is invalid.
+80029800	n	　A new memory card was detected.
+8002982c	n	　Format stopped.
+8002984c	n	　This memory card is already formatted.
+80029880	n	　Format stopped.
+800298a4	n	　Checking the memory card...
+800298d0	n	　Saving...
+800298e4	n	　Do not remove the memory card.
+8002990c	n	　Formatting...
+80029928	n	　Creating the system file...
+80029950	n	　Loading EVS data...
+80029978	n	　Please wait.
+80029994	n	　Loading...
+800299c8	f	Memory Card 1
+800299e4	f	Memory Card 2
+80029a00	fp	ＴＭ２　ＬＳＦ　　Ｓｙｓｔｅｍ　　
+80029a24	fp	ＴＭ２　ＬＳＦ　［００］　
+80029a40	f	Load EVS
+80029a64	f	Load Game
+80029a78	f	Blocks left: %d
+8006d354	np	(New)       
+8007226c	m	Zoo
+80072274	m	Art Museum
+8007227c	m	Orchard
+80072284	m	Amusement Park
+8007228c	m	Aquarium
+80072294	m	Cinema
+8007229c	m	Botanical Garden
+800722b8	f	Takumi
+800722c0	f	Miyuki
+800722c8	np	Sat
+800722cc	np	Fri
+800722d0	np	Thu
+800722d4	np	Wed
+800722d8	np	Tue
+800722dc	np	Mon
+800722e0	np	Sun
+800725f4	np	Sat
+800725f8	np	Fri
+800725fc	np	Thu
+80072600	np	Wed
+80072604	np	Tue
+80072608	np	Mon
+8007260c	np	Sun
+80072610	f	Ｎｇｔ
+80072614	fp	Ｅｖｅ
+8007261c	fp	ＰＭ
+80072624	fp	ＡＭ
+80072638	np	-kun
+80072644	np	-san

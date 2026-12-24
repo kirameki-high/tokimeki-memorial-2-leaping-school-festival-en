@@ -1,0 +1,94 @@
+Hikari: %e!
+主人公: Oh, Hikari!
+Hikari: So, I'm going to help out the Tea
+    Ceremony Club again today. How about you?
+主人公: Hmm...
+１"Okay, let's go and help."
+２"Sorry, I'm heading home today..."
+２"Sorry, I'm heading home today..."
+Hikari: Oh, I see...
+    It can't be helped.
+主人公: Sorry.
+Hikari: No, don't worry.
+    ...See you!
+主人公: Oh, Hikari...
+(...Oh, well.)
+Hikari: Hehe, that's more like it!
+    Come on, let's go!
+主人公: Oh, okay.
+Hikari: Huh, Kotoko.
+    What about the preparations?
+Kotoko: I didn't feel up to it today.
+    There isn't much
+    to prepare anyway.
+Hikari: Oh, that's too bad.
+Kotoko: Oh, did you come to help?
+    Then I suppose I could make a little effort...
+Hikari: No, that's okay, that's okay!
+    Let's just go home, all right?
+Kotoko: Thank you, Hikari.
+(...Have they forgotten about me?)
+主人公: Oh, this is where you turn off, Hikari...
+Hikari: Oh, yeah... See you!
+Kotoko: ...Shouldn't you go after her?
+主人公: Huh, go after Hikari?
+Kotoko: Who else would I mean?
+１"Y-yeah, you're right. Then..."
+２"I want to be with you, Minazuki-san."
+２"I want to be with you, Minazuki-san."
+Kotoko: That said, you're a little too late...
+    A moment's hesitation is fatal.
+    As fast as Hikari is, she'll be home by now.
+主人公: Y-yeah, you're right...
+Kotoko: ......
+主人公: .......
+Kotoko: ...Sigh.
+    Well, never mind.
+    Come with me for a bit.
+主人公: Huh?
+Kotoko: Come along, let's go.
+主人公: Oh, wait for me.
+主人公: Wow, the autumn leaves are amazing.
+Kotoko: Yes, they're magnificent.
+１"You look like a painting here, Minazuki-san."
+２"Maybe I'll come with Hikari next time."
+３"This reminds me of coming here with Sakura-san..."
+３"This reminds me of coming here with Sakura-san..."
+Kotoko: Wh-what are you saying, all of a sudden?!
+主人公: You don't have to be so shocked...
+    It's just my honest opinion.
+Kotoko: ...I-I see.
+    Well, let me thank you, at least.
+主人公: You're welcome.
+Kotoko: ...You really are an interesting person.
+主人公: Th-thanks...
+Kotoko: Oh, you're quick to catch on.
+    Make sure you remember that.
+主人公: I will.
+Kotoko: Knowing you, by the time
+    you remember it'll be winter,
+    and the view won't be like this.
+主人公: Urk...
+Kotoko: Well, perhaps that's all right too.
+    For Hikari, I mean.
+主人公: I-is it?
+Kotoko: ...You really are an interesting person.
+主人公: Th-thanks...
+Kotoko: Sakura-san?
+    Ah, the girl who transferred away, I believe.
+主人公: That's right.
+Kotoko: Sigh...
+    Hikari has it hard, too...
+主人公: Huh, why?
+Kotoko: ...Oh, no reason.
+主人公: O-oh...
+Kotoko: That part of you...
+    is just the trouble, I suppose.
+主人公: ? Hey, what...
+    was that just now?
+Kotoko: If telling you would do any good,
+    I'd shout it loud enough to burst your eardrums.
+主人公: Huh?!
+Kotoko: Don't waste your brain on it.
+    ...Come, let's go home.
+主人公: Oh, okay.

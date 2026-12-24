@@ -1,0 +1,50 @@
+(Hm? Is that Yae-san?
+ What's she up to?)
+１"I'll go after her."
+２"Oh, well. I'll go home."
+３"What should I do...?"
+３"What should I do...?"
+(I'm kind of curious.
+ Let's go after her...)
+(Oh, there she is.
+ I wonder what she's doing.
+ I'll go and talk to her...)
+主人公: Yae-san.
+Kaori: %e.
+Kaori: What is it?
+主人公: Oh, nothing, I just saw
+    you in front of the park, so...
+Kaori: I see...
+主人公: So, what were you doing?
+Kaori: Well... looking at the autumn leaves...
+主人公: Oh, now that you mention it,
+    the trees along here
+    have all turned red.
+Kaori: Yeah.
+    They're pretty...
+主人公: They sure are.
+Kaori: They must be amazing in the mountains...
+主人公: I'm sure they are.
+    I know, why don't we go and find out tomorrow?
+Kaori: Huh?
+主人公: Oh, I mean,
+    it's fine if you've got plans, but if you're free,
+    we could go and see the leaves...
+Kaori: ...Okay, sure.
+    I don't have any plans.
+主人公: Then I'll meet you at the station tomorrow.
+Kaori: Okay.
+    Well, I have to get dinner ready.
+    Bye...
+主人公: Okay, see you tomorrow.
+(Lucky!
+ Still, so Yae-san makes dinner.
+ I wonder what her home life's like...)
+(Well, never mind...
+ Okay, I'll go home.)
+(It'd be weird to go after her.
+ ...I'll go home.)
+(Hmm...)
+(Hm? Huh?
+ She's gone...)
+(...I'll go home.)

@@ -1,0 +1,73 @@
+???: %e!
+主人公: Oh, Hikari!
+Hikari: So, I'm going to help out the Tea
+    Ceremony Club again today. How about you?
+主人公: Hmm...
+１"Okay, let's go and help."
+２"Sorry, I'm heading home today..."
+２"Sorry, I'm heading home today..."
+Hikari: Oh, I see...
+    It can't be helped.
+主人公: Sorry.
+Hikari: No, don't worry.
+    ...See you!
+主人公: Oh, Hikari...
+(...Oh, well.)
+Hikari: Hehe, that's more like it!
+    Come on, let's go!
+主人公: Oh, okay.
+Hikari: Huh, Kotoko.
+    What about the preparations?
+Kotoko: I didn't feel up to it today.
+    There isn't much
+    to prepare anyway.
+Hikari: Oh, that's too bad.
+Kotoko: Oh, did you come to help?
+    Then I suppose I could make a little effort...
+Hikari: No, that's okay, that's okay!
+    Let's just go home, all right?
+Kotoko: Thank you, Hikari.
+(...Have they forgotten about me?)
+主人公: Oh, this is where you turn off, Hikari...
+Hikari: Oh, no.
+    I've got time,
+    so I thought I'd go to the bookstore.
+Kotoko: Then I'll leave you here.
+主人公: Huh? Minazuki-san?
+    ...And she's already gone.
+Hikari: Jeez, Kotoko...
+主人公: Yeah, what's up with her?
+Hikari: Huh? Oh, y-yeah.
+    So, you'll come along with me,
+    of course, right?
+主人公: Oh, okay.
+Hikari: Okaaay, then let's go!
+主人公: You read books like that, Hikari?
+Hikari: Huh?
+    Oh, yeah, sort of.
+主人公: I thought stories about
+    fairies were Shirayuki-san's specialty.
+Hikari: Hmm, is it strange for me to read them?
+１"It doesn't really suit you."
+２"No, it suits you better than I'd think."
+２"No, it suits you better than I'd think."
+Hikari: I see...
+    Maybe I should give it up...
+主人公: Huh, give what up?
+    Are you going to study script
+    writing like Shirayuki-san?
+Hikari: Oh, no, no.
+    I don't have the talent.
+    I could never beat Shirayuki-san.
+主人公: I'd kind of like to see it...
+    So,
+    what are you planning to do?
+Hikari: Really?
+    Good, that gives me some confidence.
+主人公: Confidence?
+    I don't follow you.
+Hikari: It's a se-cret.
+    Okay, I'll leave you here. Bye-bye!
+主人公: What's gotten into Hikari?
+(Well, no use thinking too hard about it.
+ I'll go home.)
