@@ -4,7 +4,7 @@ Tools, English script and notes for an unofficial English translation of *Tokime
 Leaping School Festival* (ときめきメモリアル2 Substories Leaping School Festival, Konami / KCE Tokyo, 2001,
 PlayStation, two discs).
 
-**Version 0.6.2 (24 December 2026).** The whole game is translated and still being tested. What changed in each
+**Version 0.6.3 (24 December 2026).** The whole game is translated and still being tested. What changed in each
 version, and how versions are numbered, is in [CHANGELOG.md](CHANGELOG.md). Get the patches from the
 [Releases](https://github.com/kirameki-high/tokimeki-memorial-2-leaping-school-festival-en/releases) page.
 
@@ -38,6 +38,8 @@ The Japanese PlayStation version, both discs, as BIN/CUE images. Each disc is a 
 | Data track (MD5) | Disc 1 (SLPM-86775) | Disc 2 (SLPM-86776) |
 |---|---|---|
 | Original | `9bdd627a9b705f508806007bbdfd4da9` | `4d1a5153fec8021b5f6ec6cdc08519f7` |
+| v0.6.3 | `e7723fa7bf64dbd5fb52010c8327162b` | `8e9202998683699d14bbd830d3dad03f` |
+| v0.6.3 small | the same Disc 1 | `27af5b04c0b2ccc8b068acb9776ebbd6` |
 | v0.6.2 | `6afafa74783e0e36be9e01e4777c77b5` | `e9a5efe60e719287c02f8c929b03727b` |
 | v0.6.2 small | the same Disc 1 | `9d1f93f156786912c896b3ffb8523784` |
 | v0.6.1 | `d72ef7653e192be5f5f5ad82582235fd` | `2115d18b2c134485485bde20b819d572` |
@@ -60,7 +62,7 @@ The patches go on the original Japanese discs, not on discs that already have an
 
 ## Known limits
 
-- Tested without a window in OpenEmu's PlayStation core with a Japanese BIOS. v0.6.2 was also checked in OpenEmu itself
+- Tested without a window in OpenEmu's PlayStation core with a Japanese BIOS. v0.6.2 was also checked in OpenEmu itself, v0.6.3 was not
   (title, name entry, saving, loading, disc change), but
   not on a real PlayStation.
 - 10,611 of the 10,619 different story lines have been seen in the running game in English, some of them by a test tool that
@@ -70,7 +72,7 @@ The patches go on the original Japanese discs, not on discs that already have an
 - All redrawn backgrounds, story pictures and album pages have been looked at in the running game.
 - The memory card messages, the nickname line and most customer replies in the diner game were shown by the test tool, not
   reached by playing.
-- In v0.6.2 and earlier, the orders and replies in the diner game are dark and hard to read. This is fixed for v0.6.3.
+- In v0.6.2 and earlier, the orders and replies in the diner game are dark and hard to read. v0.6.3 fixes this.
 - Small or cut-off print in the pictures is still in Japanese. [Work/menus/SIGNS.md](Work/menus/SIGNS.md) lists it, and
   marks the sign wordings that are guesses.
 - Some staff names in the credits are best guesses, listed in [Work/menus/NOTES.md](Work/menus/NOTES.md).
@@ -125,7 +127,7 @@ finished pictures and movies in `Work/menus/out/`, which are not in this reposit
 disc exactly.
 
 Steps 1 to 3 were run on 24 December 2026 from only the files in this repository and the original discs, and gave
-exactly the script build that v0.6.1 was made from. The steps are the same for v0.6.2. Steps 4 and 5 have only been run in the original working folder.
+exactly the script build that v0.6.1 was made from. The steps are the same for v0.6.2 and v0.6.3. Steps 4 and 5 have only been run in the original working folder.
 
 ## Changing a line
 
