@@ -69,6 +69,8 @@ The patches go on the original Japanese discs, not on discs that already have an
   switches on unusual branches. Of the other eight, two are in code the game never runs.
 - All four endings and their credits have run, and full games have been played by the test tool from New Game to the
   credits. Three of those full games were on v0.5.0 and one on v0.6.1.
+- Up to v0.6.3, the Options box is too narrow with a plain controller (no vibration): "Load Game" and "Load EVS" are cut
+  off. They still work. This is fixed for v0.6.4.
 - All redrawn backgrounds, story pictures and album pages have been looked at in the running game.
 - The memory card messages, the nickname line and most customer replies in the diner game were shown by the test tool, not
   reached by playing.

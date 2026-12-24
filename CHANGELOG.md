@@ -4,6 +4,7 @@ Versions are MAJOR.MINOR.PATCH. PATCH = fixes only, MINOR = something new in Eng
 
 | Version | Folder | What changed |
 |---|---|---|
+| 0.6.4 | LSF v0.6.4 | With a plain controller (no vibration) the Options box was too narrow, so "Load Game" and "Load EVS" were cut off and the volume bars stuck out. In every earlier version |
 | 0.6.3 | LSF v0.6.3 | Diner game: orders and replies are as bright as the Japanese (they were nearly unreadable), long replies use two lines so they stay on screen, the customer counter is in English ("0 Served"), and the title card has the English logo on the wall and its rice bowl back whole. God Riller: "Zanki" is now "Ships" / "Last Ship" |
 | 0.6.2 | LSF v0.6.2 | 18 long third lines shortened so the button icon no longer covers their end, the "Your surname?" box widened, and credits names changed to match Dancing Summer Vacation: Studio Foma, Yoshitaka Sakemi, Masayoshi Takahashi, Hideyuki Niisato (the last not confirmed) |
 | 0.6.1 | LSF v0.6.1 | Homura's armband (生徒会, now COUNCIL) in her standing poses |
@@ -14,4 +15,4 @@ Versions are MAJOR.MINOR.PATCH. PATCH = fixes only, MINOR = something new in Eng
 | 0.2.0 | LSF test2 | Narrow English font and the opening scene |
 | 0.1.0 | LSF test1 | One line changed, to prove the build works |
 
-The next build is 0.6.4 if it only has fixes, or 0.7.0 if something new is put into English.
+The next build is 0.6.5 if it only has fixes, or 0.7.0 if something new is put into English.

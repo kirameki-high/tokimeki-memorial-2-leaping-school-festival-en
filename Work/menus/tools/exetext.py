@@ -39,6 +39,7 @@ def patch(exe):
         if m in('n','np') and '%' not in t and a!=DATE and len(jp)>2 and jp[:2]!=b'\x82\x81' and width(t)>len(jp)*8 and not(0x80028f00<a<0x80029100): bad.append((hex(a),t,width(t),len(jp)*8))
         if (m=='n' and a>=0x800293d8 or disc and 'f' not in m) and '%' not in t:       # box width = string length: leave room for the text and the card icon
             while len(c.encode('cp932'))*8<width(t)+(24 if t[0]=='　' else 8): c+=' '
+        if a in (0x800292e4,0x80029304,0x80029324): c+=' '*(len(jp)-len(c.encode('cp932')))   # volume lines: as long as the original, they keep the Options box wide when a plain controller hides the vibration line (from DSV)
         d=c.encode('cp932')+b'\0';b[o:end]=bytes(end-o)
         if 'p' in m or a>=POOL and len(d)<=end-o or not T[a]:
             if not T[a] : print('no reference found, kept in place',hex(a),t)

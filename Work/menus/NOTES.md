@@ -7,6 +7,7 @@ Build: from `Work`, `python3 -W ignore menus/tools/build_menus.py "LSF test3" "N
 - Disc messages are copied with a fixed length (33 and 31 bytes). Use full-width letters, exactly 16 cells ("Insert") and 15 cells ("Not").
 - Save slot line holds 14 cells, so the weekday is one letter and night is Ngt.
 - Name entry: Circle picks, Cross deletes, START ends. (DSV used Triangle.) Six letters per name.
+- Options box: its width comes from the longest line. With a plain controller the vibration line is missing, so the three volume lines keep the Japanese length (`exetext.py`, same fix as DSV v0.7.1).
 - Diner narrow letters come from RESOURCE/KANJI11.TIS. Their palettes (video memory 1008,492 to 499, inside the file) were half-bright and see-through, so `haizentext.font` makes them solid white. `<BR>` splits a bubble; keep a line to about 13 letters or it leaves the screen at the side seats.
 - Diner counter: `%d` plus six wide letters is all its slot holds. God Riller's "Zanki" (spare ships) is replaced in `build_menus.py`.
 - Diner title card: `pictures.wallpaper` swaps the logo on the wall; the girl is fenced off with polygons.
