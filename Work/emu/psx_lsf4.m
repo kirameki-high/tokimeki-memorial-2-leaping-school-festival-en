@@ -7,7 +7,7 @@ typedef struct{int w,h;}Sz; typedef struct{int x,y;Sz s;}Rc;
 @interface NSObject(C)
 -(void)setSystemIdentifier:(id)x;-(void)setSystemRegion:(id)x;-(BOOL)loadFileAtPath:(id)p error:(NSError**)e;-(void)setupEmulation;-(void)executeFrame;
 -(const void*)getVideoBufferWithHint:(void*)h;-(Sz)bufferSize;-(Rc)screenRect;-(unsigned)pixelFormat;-(unsigned)pixelType;-(NSInteger)bytesPerRow;
--(NSData*)serializeStateWithError:(NSError**)e;-(BOOL)deserializeState:(NSData*)d withError:(NSError**)e;-(void)setDisc:(NSUInteger)n;
+-(NSData*)serializeStateWithError:(NSError**)e;-(BOOL)deserializeState:(NSData*)d withError:(NSError**)e;-(void)setDisc:(NSUInteger)n;-(void)saveStateToFileAtPath:(NSString*)p completionHandler:(void(^)(BOOL,NSError*))b;
 -(void)didPushPSXButton:(int)b forPlayer:(NSUInteger)p;-(void)didReleasePSXButton:(int)b forPlayer:(NSUInteger)p;-(id)ringBufferAtIndex:(NSUInteger)i;
 @end
 static NSString*sup,*bios;static id sp(id s,SEL c){return sup;}static id bp(id s,SEL c){return bios;}
@@ -128,6 +128,7 @@ int main(int c,char**v){@autoreleasepool{
   else if([o isEqual:@"ram"])[[NSData dataWithBytes:ram length:0x200000]writeToFile:a atomically:YES];
   else if([o isEqual:@"shot"])shot(a);else if([o isEqual:@"disc"])setdisc([a intValue]);
   else if([o isEqual:@"save"]){NSData*d=[core serializeStateWithError:&e];if(!d)NSLog(@"%@",e);else[d writeToFile:a atomically:YES];}
+  else if([o isEqual:@"savef"])[core saveStateToFileAtPath:a completionHandler:^(BOOL k,NSError*x){printf("savef %d\n",k);}];
   else if([o isEqual:@"load"]){if(![core deserializeState:[NSData dataWithContentsOfFile:a] withError:&e])NSLog(@"load %@",e);run(1);}
   else{NSLog(@"?? %@",o);return 2;}}
  fflush(stdout);_exit(0);}}
