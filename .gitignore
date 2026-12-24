@@ -36,6 +36,7 @@
 !/Work/emu/*.sh
 !/Work/emu/*.py
 !/Work/emu/psx.m
+!/Work/emu/psx_lsf4.m
 !/Work/emu/scenes.txt
 !/Work/emu/explore/
 /Work/emu/explore/*.txt
