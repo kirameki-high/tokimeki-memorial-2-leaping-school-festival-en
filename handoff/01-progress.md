@@ -7,6 +7,8 @@
 - Patches: `Patches/v0.6.1`, made and proved by `Work/tools/make_patches.sh "LSF v0.6.1" v0.6.1` (disc 1, disc 2, and a small disc 2 with Japanese credits).
 - Still to do: finish testing, second source for Tojo, uncertain staff names in the credits.
 
+- **Repo:** https://github.com/kirameki-high/tokimeki-memorial-2-leaping-school-festival-en (private, made 2026-12-24). This game folder is its working copy, branch `main`. `.gitignore` lets in only named files, so disc data, pictures, dumps and patches stay out. Commit as kirameki-high with the GitHub no-reply address (set in the folder's git config).
+
 ## Testing
 - **Seen running in LSF test4:** title menu, name entry ("Tanaka Kenji"), name in story text, options, save, overwrite, load from a fresh boot, extras, free talk list, disc message and swap, diner game, all four endings with their credits and back to the title.
 - **Seen running in LSF test3:** 7,400 of 10,619 different lines; 9 of 17 full playthroughs reached the credits.
@@ -19,7 +21,7 @@
 
 ## Commands (from Work/)
 - `tools/checktr.py` checks every `translations/*.txt`; `tools/rebuild.sh "BUILD NAME"` checks, builds from fresh copies, verifies the originals.
-- `tools/dr.py -p NAME...` prints the Japanese of a scene, one speech per line, with English already used elsewhere. `tools/dr.py -w NAME...` turns `draft/NAME` (row number, then English) into `translations/NAME.txt`: labels, brackets and line breaks are added, and lines that are too long are refused. **Edit `draft/NAME`, not the translations file,** except SSTART, SHM1023, SAK1023 and the short S1xxxM/N files, which are edited directly.
+- `tools/dr.py -p NAME...` prints the Japanese of a scene, one speech per line, with English already used elsewhere. `tools/dr.py -w NAME...` turns `draft/NAME` (row number, then English) into `translations/NAME.txt`: labels, brackets and line breaks are added, and lines that are too long are refused. Since v0.6.0 **edit `translations/NAME.txt` directly**: spelling changes were made there, so the drafts are out of date (and are not in the repo).
 - `tools/fix.py` changes single lines: `== NAME`, then `row new English`, on standard input.
 - `emu/pool.sh FRAMES SEED JOBS` plays every scene in `emu/scenes.txt`; text and pictures go to `shown3/play`. `emu/jump.sh FRAMES SEED SCENE` plays one. Both start from `emu/states/t3jump` (name entry, before the first scene loads); that state holds the test3 program, so remake it after changing MAIN.EXE.
 - `tools/tm.py DIR NAME` / `tools/tm.py -w DIR NAME` reuse lines already translated; `tools/review.py` writes `translations/review.html`.
