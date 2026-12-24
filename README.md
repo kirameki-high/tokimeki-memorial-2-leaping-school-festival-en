@@ -67,9 +67,10 @@ The patches go on the original Japanese discs, not on discs that already have an
   switches on unusual branches. Of the other eight, two are in code the game never runs.
 - All four endings and their credits have run, and full games have been played by the test tool from New Game to the
   credits. Three of those full games were on v0.5.0 and one on v0.6.1.
-- Some redrawn pictures have not been looked at in the running game.
-- The memory card messages and the nickname line were shown by the test tool, not reached by playing. Not seen yet: a few
-  customer replies in the diner game.
+- All redrawn backgrounds, story pictures and album pages have been looked at in the running game.
+- The memory card messages, the nickname line and most customer replies in the diner game were shown by the test tool, not
+  reached by playing.
+- In v0.6.2 and earlier, the orders and replies in the diner game are dark and hard to read. This is fixed for v0.6.3.
 - Small or cut-off print in the pictures is still in Japanese. [Work/menus/SIGNS.md](Work/menus/SIGNS.md) lists it, and
   marks the sign wordings that are guesses.
 - Some staff names in the credits are best guesses, listed in [Work/menus/NOTES.md](Work/menus/NOTES.md).

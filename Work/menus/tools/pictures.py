@@ -54,17 +54,47 @@ def buttons():
                 a=m.getpixel((i,j))/255
                 if a>.1: b[at(ox+i,oy+j)]=near([pal[bg][k]+(248-pal[bg][k])*min(1,a*1.2) for k in range(3)])
     return bytes(b)
+def wallpaper(T):
+    """diner title card: the faded logo that repeats on the wall behind the girl, Japanese -> English (title screen pictures of logo.py). Only wall pixels change."""
+    im=T.image();p=im.load();rd=lambda f:Image.open(W_+'/menus/'+f).convert('RGB').crop((26,22,471,130)).resize((106,42),Image.LANCZOS)
+    a,b=rd('x/bmp/TITLE00.BMP').load(),rd('out/TITLE00.BMP').load();rnd=random.Random(2)
+    def tile(x,y):                                       # fitted: logo 106x42 at (42,9), every 119x76, odd rows 58 to the right
+        r=(y-9)//76;yy=y-9-r*76;xx=(x-42-58*(r%2))%119
+        return (a[xx,yy],b[xx,yy]) if xx<106 and yy<42 else ((248,)*3,)*2
+    girl=Image.new('1',(T.w,T.h));d=ImageDraw.Draw(girl)  # her headband and apron are as white as the wall
+    d.polygon([(171,46),(171,27),(179,22),(187,18),(199,15),(215,13),(232,14),(243,17),(255,22),(262,34),(265,58),(250,58),(215,34),(190,40)],fill=1)
+    d.polygon([(148,240),(149,184),(163,142),(166,127),(177,115),(190,117),(200,112),(230,112),(244,118),(258,117),(267,124),(266,133),(273,142),(286,200),(286,240)],fill=1)
+    def wall(x,y):
+        if girl.getpixel((x,y)): return False
+        c=p[x,y];l=sum(c)/3;s=max(c)-min(c)
+        if 25<=x<140 and 17<=y<229: return False         # the board and its frame
+        return l>150 and s<75 if not dark(x,y) else 70<l<175 and s<40
+    def dark(x,y): return x>=262 and y>=64               # the girl's shadow on the wall
+    seen=set();st=[(2,2),(2,75),(2,140),(150,75),(160,120),(318,2),(318,100),(318,150),(318,200),(2,232),(230,2),(145,60),(150,150)]
+    while st:
+        q=st.pop()
+        if q in seen or not(0<=q[0]<T.w and 0<=q[1]<T.h) or not wall(*q): continue
+        seen.add(q);x,y=q;st+=[(x+1,y),(x-1,y),(x,y+1),(x,y-1)]
+    far=lambda c:sum(248-v for v in c);clean={q for q in seen if far(tile(*q)[0])<12};out={}
+    for x,y in seen:
+        A,B=tile(x,y)
+        if max(far(A),far(B))<12: continue
+        near=[p[i,j] for r in (3,6,10) for j in range(y-r,y+r+1) for i in range(x-r,x+r+1) if (i,j) in clean and dark(i,j)==dark(x,y)][:60]
+        if len(near)<4: continue
+        md=sorted(map(sum,near))[len(near)//2];n=rnd.choice([c for c in near if abs(sum(c)-md)<36]);out[x,y]=[n[k]-(248-B[k])*.42*(n[k]/245) for k in range(3)]
+    for (x,y),c in out.items(): T.put(x,y,T.near(c))
+    return len(seen),len(out)
 def board():
-    T=Tim(W_+'/x1/ETC/HAIZEN.TIM');random.seed(1);x0,x1,y0,y1=34,130,30,206
+    T=Tim(W_+'/x1/ETC/HAIZEN.TIM');wallpaper(T);random.seed(1);x0,x1,y0,y1=34,130,30,206
     old=[[T.get(x,y) for x in range(T.w)] for y in range(T.h)]
     green=lambda i:(lambda c:c[1]>c[0]+20 and c[1]>=c[2] and 60<c[1]<170)(T.pal[i])
     hit=Image.new('L',(T.w,T.h),0)
     for y in range(y0,y1):
         for x in range(x0,x1):
-            if not green(old[y][x]): hit.putpixel((x,y),255)
+            if not green(old[y][x]) and not(x>108 and y>186): hit.putpixel((x,y),255)
     # keep the frame: only what lies well inside the board counts as lettering
     inner=Image.new('L',(T.w,T.h),0);ImageDraw.Draw(inner).rectangle((42,38,122,200),fill=255);hit=ImageChops.multiply(hit,inner).filter(ImageFilter.MaxFilter(5))
-    clean=[(x,y) for y in range(40,200) for x in range(42,122) if not hit.getpixel((x,y))]
+    clean=[(x,y) for y in range(40,200) for x in range(42,122) if not hit.getpixel((x,y)) and not(x>108 and y>186)]
     row={}
     for x,y in clean: row.setdefault(y,[]).append(old[y][x])
     allc=[old[y][x] for x,y in clean]

@@ -16,7 +16,9 @@ for p in bins:
     os.chmod(p,0o644);d=Disc(p);fs={q:(l,s) for q,l,s,_ in d.walk()};log=[]
     e,ok=exetext.patch(d.read(*fs['MAIN.EXE']));assert ok
     if nameentry and hasattr(nameentry,'LSF'): e=nameentry.patch(e)
-    F={'MAIN.EXE':e,'HAIZEN.EXE':haizentext.patch(d.read(*fs['HAIZEN.EXE']))}
+    g=d.read(*fs['SHOOT.EXE'])         # God Riller: "zanki" is Japanese for spare ships
+    for u,v in ((b'Zanki:%d\0',b'Ships:%d\0'),(b'No Zanki!\0',b'Last Ship\0')): assert g.count(u)==1 and len(u)==len(v);g=g.replace(u,v)
+    F={'MAIN.EXE':e,'HAIZEN.EXE':haizentext.patch(d.read(*fs['HAIZEN.EXE'])),'SHOOT.EXE':g,'RESOURCE/KANJI11.TIS':haizentext.font(d.read(*fs['RESOURCE/KANJI11.TIS']))}
     for q in fs:
         if q.startswith('ETC/') and q[4:] in new: F[q]=new[q[4:]]
     assert all(len(v)==fs[q][1] for q,v in F.items()),[(q,len(v),fs[q][1]) for q,v in F.items()]

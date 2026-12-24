@@ -1,9 +1,9 @@
 """haizentext.py: English text for the diner minigame (HAIZEN.EXE). patch(exe) -> bytes, same size. Strings share the space of the old ones; every reference is rewritten."""
 import struct,sys,os
 H=os.path.dirname(os.path.abspath(__file__));F=os.path.abspath(H+'/../../x1/HAIZEN.EXE');B=0x80028000
-EN={'はーい！':'Coming!','、おまたせ～！':', ready!','さんきゅー':'Thanks!','どうもー':'Cheers!','うほっ！うまそう！':'Whoa! Looks great!','ウム！':'Mm-hm!',
- 'あら、うまそうだこと！':'My, how tasty!','どこ見てんだよ？':"What're you lookin' at?",'なに、それぇ～？':"What's thaaat?",'それ、ちがうよ！':"That's not it!",
- 'そんなものたのんでないぞー！':"I didn't order that!",'ワシのちゅーもんと<BR>ちがうとはナニゴトじゃ！':"That's not my order!<BR>What is this?!",'あら？いつそんなものたのんだかしら？':'Oh? Did I order that?',
+EN={'はーい！':'Coming!','、おまたせ～！':', ready!','さんきゅー':'Thanks!','どうもー':'Cheers!','うほっ！うまそう！':'Whoa!<BR>Looks great!','ウム！':'Mm-hm!',
+ 'あら、うまそうだこと！':'My, how<BR>tasty!','どこ見てんだよ？':"What're you<BR>lookin' at?",'なに、それぇ～？':"What's<BR>thaaat?",'それ、ちがうよ！':"That's<BR>not it!",
+ 'そんなものたのんでないぞー！':"I didn't<BR>order that!",'ワシのちゅーもんと<BR>ちがうとはナニゴトじゃ！':"What's this?!<BR>Not my order!",'あら？いつそんなものたのんだかしら？':'Oh? Did I<BR>order that?',
  'ダンプしてこんなトコ見てる暇あったら普通に遊びなさい！':'If you have time to dump this, go play!','うなどん':'Eel Bowl','ひがわり<BR>ていしょく':'Daily<BR>Special','かつどん':'Katsudon','ラーメン':'Ramen','カレー':'Curry'}
 def patch(exe):
     b=bytearray(exe[0x800:]);src=bytes(b);n=len(src)//4;w=struct.unpack('<%dI'%n,src[:n*4])
@@ -32,5 +32,14 @@ def patch(exe):
             if kind=='ptr': struct.pack_into('<I',b,o,B+k)
             else: assert (a+0x8000)>>16==(B+k+0x8000)>>16;struct.pack_into('<H',b,o,(B+k)&0xffff)
     o=0x8003682c-B;assert struct.unpack_from('<I',b,o)[0]==0x8c43e36c;struct.pack_into('<I',b,o,0x24030008)   # bubble width: 8 px per English letter, not 12
+    o=src.index('%dにんアガリ\n'.encode('cp932'));assert not any(b[o+13:o+16]);b[o:o+16]=b'%d '+'Ｓｅｒｖｅｄ\0'.encode('cp932')      # customers finished; the wide letters are the white ones
     print('diner text',len(A),'strings;',sum(len(v) for v in R.values()),'references');return exe[:0x800]+bytes(b)
+def font(t):
+    """RESOURCE/KANJI11.TIS: the narrow letters' palettes (video memory 1008,492 to 499) are half-bright and see-through, so English was much darker than the Japanese. Make them solid white; the game tints them."""
+    t=bytearray(t);n=0
+    for y in range(236,244):
+        for i in range(16):
+            o=0x803c+(y*64+48+i)*2;v=struct.unpack_from('<H',t,o)[0];assert v in(0,0xbdef)
+            if v: struct.pack_into('<H',t,o,0x7fff);n+=1
+    assert n==64;return bytes(t)
 if __name__=='__main__': e=open(F,'rb').read();assert len(patch(e))==len(e)

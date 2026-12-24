@@ -7,6 +7,10 @@ Build: from `Work`, `python3 -W ignore menus/tools/build_menus.py "LSF test3" "N
 - Disc messages are copied with a fixed length (33 and 31 bytes). Use full-width letters, exactly 16 cells ("Insert") and 15 cells ("Not").
 - Save slot line holds 14 cells, so the weekday is one letter and night is Ngt.
 - Name entry: Circle picks, Cross deletes, START ends. (DSV used Triangle.) Six letters per name.
+- Diner narrow letters come from RESOURCE/KANJI11.TIS. Their palettes (video memory 1008,492 to 499, inside the file) were half-bright and see-through, so `haizentext.font` makes them solid white. `<BR>` splits a bubble; keep a line to about 13 letters or it leaves the screen at the side seats.
+- Diner counter: `%d` plus six wide letters is all its slot holds. God Riller's "Zanki" (spare ships) is replaced in `build_menus.py`.
+- Diner title card: `pictures.wallpaper` swaps the logo on the wall; the girl is fenced off with polygons.
+- Whole album without playing: the line below, plus 64 bytes of `01` at 80012800, 80012840, 80012880 and 800128c0; Disc 2 in.
 - Diner speech bubbles were sized 12 px a letter and are now 8 px (code at 8003682c).
 - Menko: the screen texts are already English. Album graphics too.
 - Extras without finishing the game: from the title, `hex=80033d84:87d0000c hex=80012806:010101010101`, then Circle.
