@@ -8,6 +8,7 @@
 !/translations/
 !/handoff/
 !/Work/
+!/screenshots/
 
 /translations/*
 !/translations/*.txt
@@ -69,3 +70,10 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# The only pictures allowed in: four screenshots for the README (Craig, 24 December 2026)
+/screenshots/*
+!/screenshots/title.png
+!/screenshots/hikari-festival.png
+!/screenshots/choice.png
+!/screenshots/homura-patrol.png

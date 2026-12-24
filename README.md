@@ -13,6 +13,11 @@ version, and how versions are numbered, is in [CHANGELOG.md](CHANGELOG.md). Get 
 - A small Disc 2 patch leaves the credits in Japanese. They are videos, and redrawing them makes the full patch
   about 94 MB instead of 1 MB.
 
+| | |
+|---|---|
+| ![Title screen with the logo and menu in English](screenshots/title.png) | ![Hikari at the school gate, asking to go around the festival together](screenshots/hikari-festival.png) |
+| ![Hikari and Kotoko, with a choice of three replies](screenshots/choice.png) | ![Homura on patrol, shouting for people to make way](screenshots/homura-patrol.png) |
+
 The names, honorifics and character voices follow the
 [Dancing Summer Vacation](https://github.com/kirameki-high/tokimeki-memorial-2-dancing-summer-vacation-en) translation.
 The translation and tools were made with Claude (Anthropic), directed by Craig.
@@ -22,7 +27,8 @@ The translation and tools were made with Claude (Anthropic), directed by Craig.
 This is an unofficial fan project, not affiliated with, endorsed by or sponsored by Konami. *Tokimeki Memorial*
 and all related names, characters and artwork belong to Konami Digital Entertainment.
 
-This repository contains no disc images, BIOS files, pictures, video or Japanese script. You need your own copy of
+This repository contains no disc images, BIOS files, extracted pictures, video or Japanese script. The four screenshots above
+show what the patch looks like, and their artwork belongs to Konami. You need your own copy of
 the game. Only xdelta patches are ever released, never patched images.
 
 ## Which discs you need
