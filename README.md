@@ -4,9 +4,10 @@ Tools, English script and notes for an unofficial English translation of *Tokime
 Leaping School Festival* (ときめきメモリアル2 Substories Leaping School Festival, Konami / KCE Tokyo, 2001,
 PlayStation, two discs).
 
-**Version 0.6.1 (24 December 2026).** The whole game is translated and still being tested. What changed in each
+**Version 0.6.2 (24 December 2026).** The whole game is translated and still being tested. What changed in each
 version, and how versions are numbered, is in [CHANGELOG.md](CHANGELOG.md). Get the patches from the
-[Releases](https://github.com/kirameki-high/tokimeki-memorial-2-leaping-school-festival-en/releases) page.
+[Releases](https://github.com/kirameki-high/tokimeki-memorial-2-leaping-school-festival-en/releases) page
+(v0.6.1 is the newest one there so far).
 
 - In English: every scene (13,812 lines and choices), menus, memory card messages, name entry, the diner game,
   background signs, the game logo and the credits of all four endings.
@@ -32,6 +33,8 @@ The Japanese PlayStation version, both discs, as BIN/CUE images. Each disc is a 
 | Data track (MD5) | Disc 1 (SLPM-86775) | Disc 2 (SLPM-86776) |
 |---|---|---|
 | Original | `9bdd627a9b705f508806007bbdfd4da9` | `4d1a5153fec8021b5f6ec6cdc08519f7` |
+| v0.6.2 | `6afafa74783e0e36be9e01e4777c77b5` | `e9a5efe60e719287c02f8c929b03727b` |
+| v0.6.2 small | the same Disc 1 | `9d1f93f156786912c896b3ffb8523784` |
 | v0.6.1 | `d72ef7653e192be5f5f5ad82582235fd` | `2115d18b2c134485485bde20b819d572` |
 | v0.6.1 small | the same Disc 1 | `76482234b68a4729a885697485b899aa` |
 
@@ -43,7 +46,7 @@ The patches go on the original Japanese discs, not on discs that already have an
 2. Patch each disc's `.bin` with the `.xdelta` file for the same disc:
 
    ```sh
-   xdelta3 -d -s "ORIGINAL Disc 1.bin" "LSF-English-v0.6.1-disc1.xdelta" "NEW Disc 1.bin"
+   xdelta3 -d -s "ORIGINAL Disc 1.bin" "LSF-English-VERSION-disc1.xdelta" "NEW Disc 1.bin"
    ```
 
 3. Give the new file the name that the `.cue` expects.
@@ -54,10 +57,10 @@ The patches go on the original Japanese discs, not on discs that already have an
 
 - Tested without a window in OpenEmu's PlayStation core with a Japanese BIOS. Not yet played in OpenEmu itself, and
   not on a real PlayStation.
-- 9,892 of the 10,619 different story lines (93%) have been seen on screen in English. The rest have only passed
+- About 97% of the 10,619 different story lines have been seen on screen in English, most of them in v0.5.0. The rest have only passed
   file checks: width, line count, speaker labels and choices.
 - All four endings and their credits have run, and full games have been played by the test tool from New Game to the
-  credits. Those full games were on v0.5.0.
+  credits. Three of those full games were on v0.5.0 and one on v0.6.1.
 - Some redrawn pictures have not been looked at in the running game.
 - Not seen yet: some memory card error messages and a few customer replies in the diner game.
 - Small or cut-off print in the pictures is still in Japanese. [Work/menus/SIGNS.md](Work/menus/SIGNS.md) lists it, and
@@ -114,7 +117,7 @@ finished pictures and movies in `Work/menus/out/`, which are not in this reposit
 disc exactly.
 
 Steps 1 to 3 were run on 24 December 2026 from only the files in this repository and the original discs, and gave
-exactly the script build that v0.6.1 was made from. Steps 4 and 5 have only been run in the original working folder.
+exactly the script build that v0.6.1 was made from. The steps are the same for v0.6.2. Steps 4 and 5 have only been run in the original working folder.
 
 ## Changing a line
 

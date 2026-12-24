@@ -7,7 +7,7 @@ H=os.path.dirname(os.path.abspath(__file__));R=H+'/../../..';sys.path[:0]=[R+'/W
 import textpatch
 from mips import asm
 LSF=True;B=0x80028000;A0,A1=0x8003a0ac,0x8003a4f0;B0,B1=0x8003a640,0x8003a8e8;CELL=10;NAMEW=176
-PROMPT=['Your surname? ','Your first name? ','All right? '];LABEL='Name: '
+PROMPT=['Your surname?  ','Your first name? ','All right? '];LABEL='Name: '
 W=lambda s:''.join('　' if c==' ' else {'-':'－',"'":'’','.':'．'}.get(c,chr(ord(c)+0xfee0)) for c in s)
 LEFT=['ABCDEFGHIJ','KLMNOPQRST',"UVWXYZ - '",'0123456789',".!?&,- ' ."]
 RIGHT=['abcdefghi','jklmnopqr',"stuvwxyz'",'-.       ']+[' '*9]*2

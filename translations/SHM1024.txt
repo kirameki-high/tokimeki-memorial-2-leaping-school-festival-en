@@ -18,7 +18,7 @@ Homura: Good, then come with me a sec.
     Come with you where?
 Homura: Where? Ain't it obvious?
     It's patrol tiiime for Homura Akai, the Hibikino High
-    student council president who shuts up cryin' babies!!
+    council president who shuts up cryin' babies!!
 主人公: ...A-and what does that have to do with me?
 Homura: ...Man, you're slow.
     I'm sayin' we're goin' on patrol together,
@@ -139,7 +139,7 @@ Homura: All right.
     ...Thanks for having me!
 (...Same as ever...
  This room is something else...
- Well, of course she hasn't cleaned since yesterday...)
+ Of course she hasn't cleaned since yesterday...)
 Homura: Huh? What's up?
     You're spacin' out.
 主人公: N-no, it's nothing...
@@ -459,7 +459,7 @@ Homura: What the heck?
     I've got plans of my own...
 Homura: I get it, I get it.
     Fine, I'll just go by myself.
-    ...Ahh, it's lonely bein' the student council president.
+    ...Ahh, it's lonely bein' council president.
 主人公: ...
 Homura: See ya.
     Come hang out with me by the 22nd century.

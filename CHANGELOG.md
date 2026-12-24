@@ -4,6 +4,7 @@ Versions are MAJOR.MINOR.PATCH. PATCH = fixes only, MINOR = something new in Eng
 
 | Version | Folder | What changed |
 |---|---|---|
+| 0.6.2 | LSF v0.6.2 | 18 long third lines shortened so the button icon no longer covers their end, the "Your surname?" box widened, and credits names changed to match Dancing Summer Vacation: Studio Foma, Yoshitaka Sakemi, Masayoshi Takahashi, Hideyuki Niisato (the last not confirmed) |
 | 0.6.1 | LSF v0.6.1 | Homura's armband (生徒会, now COUNCIL) in her standing poses |
 | 0.6.0 | LSF v0.6.0 | Signs in 29 backgrounds and 15 event pictures, and the game logo, in English. "Godriller" and "Grey-chan" now match Dancing Summer Vacation. Wording: `Work/menus/SIGNS.md` |
 | 0.5.0 | LSF test5 | Mei's hand-drawn sign and its album copies in English |
@@ -12,4 +13,4 @@ Versions are MAJOR.MINOR.PATCH. PATCH = fixes only, MINOR = something new in Eng
 | 0.2.0 | LSF test2 | Narrow English font and the opening scene |
 | 0.1.0 | LSF test1 | One line changed, to prove the build works |
 
-The next build is 0.6.2 if it only has fixes, or 0.7.0 if something new is put into English.
+The next build is 0.6.3 if it only has fixes, or 0.7.0 if something new is put into English.

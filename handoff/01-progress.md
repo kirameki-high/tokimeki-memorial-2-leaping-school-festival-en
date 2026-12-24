@@ -4,7 +4,10 @@
 - Originals: `Japanese/LSF Disc 1.bin`, `LSF Disc 2.bin` (read-only, MD5s match README).
 - **Script: all 13,812 rows have an English draft** (`translations/*.txt`, one file per overlay). `checktr.py` finds no problems and every overlay fits.
 - Builds in `Work/`: `LSF original` (unpatched), `LSF test1` (one line), `LSF test2` (font, opening scene), `LSF test3` (whole script draft), **`LSF test4`** (test3 plus menus, name entry, save messages, diner game, pictures and English ending credits; made by `Work/menus/tools/build_menus.py`, see `Work/menus/NOTES.md`). **`LSF test5`** = test4 plus Mei's poster in English (E_ST099.TML and its album copies L_/S_ST099.BMP, made by `menus/tools/poster.py`; seen running in the festival scene). Builds now use semantic versions (Craig, 2026-12-24): test5 = 0.5.0, **`LSF v0.6.1`** (2026-12-24, newest; v0.6.0 without Homura's armband) = new script build `LSF script v0.6.0` plus menus, English signs and logo; see `CHANGELOG.md` and `translations/VERSION`.
-- Patches: `Patches/v0.6.1`, made and proved by `Work/tools/make_patches.sh "LSF v0.6.1" v0.6.1` (disc 1, disc 2, and a small disc 2 with Japanese credits).
+- **Newest: `LSF v0.6.2`** (from `LSF script v0.6.2`): fixes listed in `CHANGELOG.md`. `Work/tools/thirdline.py 424` lists third lines the button icon would cover (now none); `Work/menus/tools/credits.sh` redraws the credits. The Japanese movies it reads are in `Work/menus/x/mov/jp`.
+- `../Screenshots v0.6.1`: clean pictures for the release page, not in the repo. `emu/shots.sh OUT N SCENE...` takes more.
+- Patches: `Patches/v0.6.2`, made and proved by `Work/tools/make_patches.sh "LSF v0.6.2" v0.6.2` (disc 1, disc 2, and a small disc 2 with Japanese credits).
+- Second explorer pass finished (51 scenes, no stops, about 97% of lines). Third pass: `emu/explore/todo_late.txt`, seeds 3 and 4, on v0.6.2.
 - Still to do: finish testing, second source for Tojo, uncertain staff names in the credits.
 
 - **Repo:** https://github.com/kirameki-high/tokimeki-memorial-2-leaping-school-festival-en (private, made 2026-12-24). This game folder is its working copy, branch `main`. `.gitignore` lets in only named files, so disc data, pictures, dumps and patches stay out. Commit as kirameki-high with the GitHub no-reply address (set in the folder's git config).

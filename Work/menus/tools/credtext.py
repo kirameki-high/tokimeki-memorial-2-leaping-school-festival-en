@@ -11,22 +11,22 @@ for y,a,b in ((543,'Akane Ichimonji','Mayumi Nomura'),(586,'Homura Akai','Motoko
  (984,'Maeka Kudanshita','Miho Yamada'),(1027,'Takumi Sakaki','Yuki Masuda'),(1071,'Junichiro Hokari','Kenji Nojima'),(1114,'Saki Nijino','Sachiko Sugawara'),(1158,'Rei Ijuin','Narumi Tsunoda'),
  (1202,'Kaoru Ichimonji','Norio Wakamoto'),(1245,"Akane's Father",'Shozo Iizuka'),(1289,'Osawa','Akio Nojima'),(1302,'(Diner Owner)',''),(1332,'Ringo Akai','Koichi Kitamura'),(1345,"(Homura's Grandpa)",''),
  (1375,'Tome Tojo','Haruko Kitahama'),(1419,'','Masaaki Okura'),(1464,'','Ben Takada'),(1509,'','Takao Okuyama'),(1591,'Kazumi Bakuretsuzan','Goro Naya')): L.append((y,'P',a,b))
-L+=[(1711,'H','Staff'),(1754,'c','Production'),(1771,'C','Studio Forma')]
+L+=[(1711,'H','Staff'),(1754,'c','Production'),(1771,'C','Studio Foma')]
 def col(role,rows): # rows: (y,name[,suffix])
     for i,r in enumerate(rows): L.append((r[0],'P',role if i==0 else '',*r[1:]))
 col('Game Design',[(1815,'Yasuhiro Iwata')])
 col('Scenario',[(1844,'Yasuhiro Iwata'),(1859,'Yuichi Uemura'),(1873,'Yoshitaka Shirai'),(1888,'Shinsuke Nishiura',K)])
-col('Programming',[(1917,'Yoshitaka Sakami'),(1931,'Motohiro Katsume')])
-col('Graphics',[(1960,'Masaki Takahashi'),(1975,'Tsutomu Fukada'),(1989,'Junpei Kato'),(2004,'Rei Ishida'),(2018,'Katsuhisa Ishino'),(2033,'Yoshimi Fukuda'),(2047,'Shintaro Watanabe'),(2062,'Toshiro Chiba'),(2076,'Hisashi Wada')])
+col('Programming',[(1917,'Yoshitaka Sakemi'),(1931,'Motohiro Katsume')])
+col('Graphics',[(1960,'Masayoshi Takahashi'),(1975,'Tsutomu Fukada'),(1989,'Junpei Kato'),(2004,'Rei Ishida'),(2018,'Katsuhisa Ishino'),(2033,'Yoshimi Fukuda'),(2047,'Shintaro Watanabe'),(2062,'Toshiro Chiba'),(2076,'Hisashi Wada')])
 col('Character Design',[(2105,'Akira Otsuka','(Studio Kikan)')])
-col('Character Key Art',[(2134,'Yuji Takahashi'),(2149,'Masaki Takahashi')])
-col('Background Key Art',[(2178,'Yuji Takahashi'),(2193,'Masaki Takahashi'),(2207,'Katsuhisa Ishino'),(2222,'Toshiro Chiba')])
+col('Character Key Art',[(2134,'Yuji Takahashi'),(2149,'Masayoshi Takahashi')])
+col('Background Key Art',[(2178,'Yuji Takahashi'),(2193,'Masayoshi Takahashi'),(2207,'Katsuhisa Ishino'),(2222,'Toshiro Chiba')])
 col('Menko Key Art',[(2250,'Yuriko Takase')])
 col('Menko Digital Paint',[(2279,'Makiko Doi',BU),(2293,'Shiho Oshikiri',BU),(2308,'Maki Miyamura',BU),(2322,'Reiko Kitajima',BU)])
 col('Menko Final Check',[(2352,'Natsue Sasaki')]);col('Menko Production',[(2381,'Koji Nakano')])
 L.append((2438,'H','Sound'))
 col('Music',[(2467,'Atsushi Sato',K),(2496,'Sayaka Yamaoka',K)]);col('Sound Effects',[(2526,'Taku Urabe',K)]);col('Sound Driver Program',[(2555,'Osamu Kasai',K)])
-L+=[(2598,'c','Audio Production'),(2614,'C','Studio Forma')]
+L+=[(2598,'c','Audio Production'),(2614,'C','Studio Foma')]
 col('Sound Director',[(2659,'Yasuhiro Iwata')]);col('Recording Engineer',[(2688,'Osamu Takizawa')])
 col('Voice Editing',[(2716,'Ryosuke Mayuzumi'),(2731,'Satoru Tsugawa'),(2746,'Fumiyuki Ubukata'),(2760,'Hideaki Shirakabe'),(2775,'Takao Okuyama')])
 col('Sound Effects',[(2803,'Ryosuke Mayuzumi')]);col('Sound Effect Sources',[(2833,'Yukiyoshi Itokawa')]);col('Voice Recording Coordinator',[(2862,'Akiko Kitazawa','(Aoni Pro.)')])
@@ -35,7 +35,7 @@ col('Director & Storyboards',[(2976,'Shigenori Kageyama')]);col('Character & Ani
 col('Art Director',[(3035,'Shigemi Ikeda')]);col('Director of Photography',[(3064,'Yoshito Kuwa')]);col('Color Design',[(3093,'Ryota Nakada')])
 col('Key Animation',[(3122,'Tsutomu Oshiro'),(3136,'Toyohiro Okada'),(3151,'Akiko Asaki'),(3165,'Jun Uemura'),(3180,'Kazuo Sakai'),(3194,'Koji Ogawa'),(3209,'Akira Otsuka')])
 col('Backgrounds',[(3238,'Atelier Musa'),(3252,'Mini Art')]);col('In-between Check',[(3281,'Tatsuya Kawashima'),(3296,'Mitsunori Matsumoto')])
-col('In-betweens',[(3325,'F.A.I')]);col('Color & Paint Check',[(3354,'Ryota Nakada')]);col('Paint',[(3382,'F.A.I')]);col('Photography & Editing',[(3412,'Visual Workshop')]);col('Production Manager',[(3441,'Hideyuki Niizato')])
+col('In-betweens',[(3325,'F.A.I')]);col('Color & Paint Check',[(3354,'Ryota Nakada')]);col('Paint',[(3382,'F.A.I')]);col('Photography & Editing',[(3412,'Visual Workshop')]);col('Production Manager',[(3441,'Hideyuki Niisato')])
 L.append((3514,'C','Cooperation'))
 for y,n in zip((3542,3557,3571,3585,3600,3614,3629,3644),('Aoni Production','Arts Vision','Sigma Seven','81 Produce','Haikyo','Ezaki Production','Production Baobab','Theatre Echo')): L.append((y,'C',n))
 L.append((3702,'H','Vocal Songs'))
