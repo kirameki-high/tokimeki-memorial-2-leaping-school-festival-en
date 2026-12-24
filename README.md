@@ -5,7 +5,8 @@ Leaping School Festival* (ときめきメモリアル2 Substories Leaping School
 PlayStation, two discs).
 
 **Version 0.6.1 (24 December 2026).** The whole game is translated and still being tested. What changed in each
-version, and how versions are numbered, is in [CHANGELOG.md](CHANGELOG.md). The patches are not in this repository.
+version, and how versions are numbered, is in [CHANGELOG.md](CHANGELOG.md). Get the patches from the
+[Releases](https://github.com/kirameki-high/tokimeki-memorial-2-leaping-school-festival-en/releases) page.
 
 - In English: every scene (13,812 lines and choices), menus, memory card messages, name entry, the diner game,
   background signs, the game logo and the credits of all four endings.
