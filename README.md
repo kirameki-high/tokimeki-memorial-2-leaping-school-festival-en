@@ -6,8 +6,7 @@ PlayStation, two discs).
 
 **Version 0.6.2 (24 December 2026).** The whole game is translated and still being tested. What changed in each
 version, and how versions are numbered, is in [CHANGELOG.md](CHANGELOG.md). Get the patches from the
-[Releases](https://github.com/kirameki-high/tokimeki-memorial-2-leaping-school-festival-en/releases) page
-(v0.6.1 is the newest one there so far).
+[Releases](https://github.com/kirameki-high/tokimeki-memorial-2-leaping-school-festival-en/releases) page.
 
 - In English: every scene (13,812 lines and choices), menus, memory card messages, name entry, the diner game,
   background signs, the game logo and the credits of all four endings.
