@@ -55,12 +55,12 @@ Homura: Okay! All riiight,
 主人公: ...Isn't there anything that looks like fun...?
 (Huh? Over there, isn't that...?)
 主人公: Heeey, Ijuin-san!
-Mei: Oh, it is you there.
+Mei: Oh, it is you.
     What are you doing in a place like this?
 主人公: What? It's an arcade,
     so of course I came to play games.
 Mei: Oh, that is true too. To impress Mei...
-    You there are quite something.
+    You are quite something.
 主人公: Y-you think so...?
     By the way, Ijuin-san, did you come by yourself?
 Mei: Y-yes, indeed.
@@ -68,7 +68,7 @@ Mei: Y-yes, indeed.
 主人公: Oh, I see.
     So you came here in secret, Ijuin-san.
 Mei: Well, you could say so.
-    By the way, are you there alone too?
+    By the way, are you alone too?
 主人公: Huh? Oh, I'm...
 Homura: Heeey, what're ya doin'?
 Mei: Hm? Mei hears a voice she has heard somewhere.
@@ -108,7 +108,7 @@ Homura: ...Nah, it's okay.
 主人公: Huh? O-okay...
 Mei: Hm? You there.
     Why are you following the mountain monkey?
-    You there may stay here, you know.
+    You may stay here, you know.
 主人公: Huh?
     But I came with Homura...
 Mei: What?
@@ -132,7 +132,7 @@ Mei: Heh heh heh, that is good.
     ...Very well, then you shall go first.
 Homura: What?
     If ya wanna go first, go ahead.
-Mei: Heh, you there understand nothing.
+Mei: Heh, you understand nothing.
     The star always appears last.
 Homura: Yeah, yeah, I can't keep up with this,
     jeez... Okay, I'm goin'.
@@ -185,7 +185,7 @@ Homura: Huh? Silly things?
     You sayin' what I do is silly?!
     Want me to send ya both to hell?!
 Mei: Indeed, this is all because you
-    there never make yourself clear!
+    never make yourself clear!
     It is all your fault!!
 主人公: Huh? How is it?! ...Never mind that,
     come on, calm down, both of you...

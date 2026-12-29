@@ -185,11 +185,11 @@ Mei: You there, you shall keep Mei company today!
 Mei: Indeed. You are free anyway, are you not?
 主人公: Y-yeah, I guess so...
     ...What are we going to do?
-Mei: You shall come with me to Mei's manor.
+Mei: You shall come with me to Mei's mansion.
 主人公: Huh? Your house, Ijuin-san?
 Mei: It is nothing so common as a house!!
-    Call it a manor!
-主人公: Oh, right... So, why go to this manor?
+    Call it a mansion!
+主人公: Oh, right... So, why go to this mansion?
 Mei: You will learn the reason later.
     Well, are you coming or not?
     Make yourself clear.
@@ -200,7 +200,7 @@ Mei: "I would be honored to join you" is the proper
 Mei: Hahahaha, there is no need to be so nervous.
     Though you should indeed feel honored.
     Hahhahha!!
-(Hmm, Ijuin-san's house... I mean, manor...
+(Hmm, Ijuin-san's house... I mean, mansion...
  It'll be my first time inside.
  I'm kind of curious...)
 (But Homura was acting a little strange.
