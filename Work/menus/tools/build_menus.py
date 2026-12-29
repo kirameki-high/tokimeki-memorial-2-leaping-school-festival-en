@@ -1,7 +1,7 @@
 """build_menus.py SRC_BUILD OUT_BUILD: copy a finished script build and add the English menus, pictures and minigame text on top. SRC_BUILD is only read. (From DSV.)"""
 import sys,os,glob,subprocess,struct
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.join(H,'../../..');sys.path[:0]=[H,R+'/handoff/tools',R+'/Work/tools']
-import exetext,haizentext
+import exetext,haizentext,stamp
 try: import nameentry
 except ImportError: nameentry=None
 from build import put,Disc,fix
@@ -11,6 +11,7 @@ for f in sorted(glob.glob(src+'/*')):
     n=os.path.basename(f).replace(a,b);subprocess.check_call(['cp','-c',f,dst+'/'+n])
     if n.endswith(('.cue','.m3u')): t=open(dst+'/'+n).read().replace(a,b);os.chmod(dst+'/'+n,0o644);open(dst+'/'+n,'w').write(t)
 O=R+'/Work/menus/out/';new={n:open(O+n,'rb').read() for n in sorted(os.listdir(O)) if n.endswith(('.BMP','.TIM','.TML'))}
+new['TITLE00.BMP']=stamp.stamp(new['TITLE00.BMP']);print('title screen shows',stamp.version())
 bins=sorted(glob.glob(dst+'/*.bin'));assert len(bins)==2
 for p in bins:
     os.chmod(p,0o644);d=Disc(p);fs={q:(l,s) for q,l,s,_ in d.walk()};log=[]
