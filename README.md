@@ -4,7 +4,7 @@ Tools, English script and notes for an unofficial English translation of *Tokime
 Leaping School Festival* (ときめきメモリアル2 Substories Leaping School Festival, Konami / KCE Tokyo, 2001,
 PlayStation, two discs).
 
-**Version 0.6.4 (25 December 2026).** The whole game is translated and still being tested. What changed in each
+**Version 0.6.5 (30 December 2026).** The whole game is translated and still being tested. What changed in each
 version, and how versions are numbered, is in [CHANGELOG.md](CHANGELOG.md). Get the patches from the
 [Releases](https://github.com/kirameki-high/tokimeki-memorial-2-leaping-school-festival-en/releases) page.
 
@@ -38,6 +38,8 @@ The Japanese PlayStation version, both discs, as BIN/CUE images. Each disc is a 
 | Data track (MD5) | Disc 1 (SLPM-86775) | Disc 2 (SLPM-86776) |
 |---|---|---|
 | Original | `9bdd627a9b705f508806007bbdfd4da9` | `4d1a5153fec8021b5f6ec6cdc08519f7` |
+| v0.6.5 | `a7d88183d0f994190bfac349d292cfd6` | `89f5c52109af972e6ff0a8d8a7d6b6d3` |
+| v0.6.5 small | the same Disc 1 | `31b2ee9790806595fbc4977167a283af` |
 | v0.6.4 | `11c5ab7e1d71e8c1f3022639e1ec8c8b` | `dd93d63331ebe3e9ff4126c6067805bd` |
 | v0.6.4 small | the same Disc 1 | `dc3844489f26b151f59f2b8b563ffa6f` |
 | v0.6.3 | `e7723fa7bf64dbd5fb52010c8327162b` | `8e9202998683699d14bbd830d3dad03f` |
@@ -67,7 +69,7 @@ The patches go on the original Japanese discs, not on discs that already have an
 - Tested without a window in OpenEmu's PlayStation core with a Japanese BIOS. v0.6.2 was also checked in OpenEmu itself
   (title, name entry, saving, loading, disc change). Later versions have not been, and no version has been tried on a
   real PlayStation. The title screen, Options, name entry and first story lines of v0.6.4 were also seen in RetroArch's
-  DuckStation core.
+  DuckStation core, and the title screen of v0.6.5 in both cores.
 - 10,611 of the 10,619 different story lines have been seen in the running game in English, some of them by a test tool that
   switches on unusual branches. Of the other eight, two are in code the game never runs.
 - All four endings and their credits have run, and full games have been played by the test tool from New Game to the
@@ -132,7 +134,7 @@ finished pictures and movies in `Work/menus/out/`, which are not in this reposit
 disc exactly.
 
 Steps 1 to 3 were run on 24 December 2026 from only the files in this repository and the original discs, and gave
-exactly the script build that v0.6.1 was made from. The steps are the same for v0.6.2 to v0.6.4. Steps 4 and 5 have only been run in the original working folder.
+exactly the script build that v0.6.1 was made from. The steps are the same for v0.6.2 to v0.6.5. Steps 4 and 5 have only been run in the original working folder.
 
 ## Changing a line
 
